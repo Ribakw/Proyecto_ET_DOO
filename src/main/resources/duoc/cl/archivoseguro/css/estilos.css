@@ -1,0 +1,206 @@
+/* ArchivoSeguro - tema visual (variante I1)
+   Azul marino (seguridad y confianza), papel crema (documentos) y ámbar (sello / acento). */
+
+.root {
+    -azul: #1F3A5F;
+    -azul-oscuro: #14263F;
+    -papel: #F5F1E8;
+    -papel-oscuro: #E8E1D0;
+    -borde: #CFC6AE;
+    -ambar: #C9A227;
+    -ambar-claro: #F3E3A6;
+    -rojo: #9B2C2C;
+    -rojo-oscuro: #7A2020;
+    -texto: #222B36;
+
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* ---------- Estructura general ---------- */
+.raiz,
+.contenedor-formulario {
+    -fx-background-color: -papel;
+}
+
+.label {
+    -fx-text-fill: -texto;
+}
+
+.encabezado {
+    -fx-background-color: -azul;
+    -fx-border-color: -ambar;
+    -fx-border-width: 0 0 4 0;
+}
+
+.titulo-app {
+    -fx-text-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo-app {
+    -fx-text-fill: -papel-oscuro;
+    -fx-font-size: 13px;
+}
+
+.barra-acciones {
+    -fx-background-color: -papel-oscuro;
+    -fx-border-color: -borde;
+    -fx-border-width: 1 0 0 0;
+}
+
+.texto-estado {
+    -fx-text-fill: -azul;
+    -fx-font-weight: bold;
+}
+
+/* ---------- Botones ---------- */
+.button {
+    -fx-background-color: -azul;
+    -fx-text-fill: white;
+    -fx-background-radius: 4;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: -azul-oscuro;
+}
+
+.button:focused {
+    -fx-border-color: -ambar;
+    -fx-border-width: 2;
+    -fx-border-radius: 4;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+
+.boton-secundario {
+    -fx-background-color: transparent;
+    -fx-text-fill: -azul;
+    -fx-border-color: -azul;
+    -fx-border-radius: 4;
+}
+
+.boton-secundario:hover {
+    -fx-background-color: -papel-oscuro;
+}
+
+.boton-peligro {
+    -fx-background-color: -rojo;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: -rojo-oscuro;
+}
+
+/* ---------- Tabla ---------- */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: -borde;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: -azul;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: -azul;
+    -fx-border-color: -azul-oscuro;
+    -fx-border-width: 0 1 0 0;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-table-cell-border-color: #EAE4D3;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #FAF7EF;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: -ambar-claro;
+}
+
+.table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: -azul-oscuro;
+}
+
+.table-cell {
+    -fx-text-fill: -texto;
+}
+
+/* ---------- Campos de formulario ---------- */
+.text-field,
+.combo-box-base {
+    -fx-background-color: white;
+    -fx-border-color: -borde;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.text-field {
+    -fx-padding: 6 8 6 8;
+}
+
+.text-field:focused,
+.combo-box-base:focused {
+    -fx-border-color: -ambar;
+    -fx-border-width: 2;
+}
+
+.text-field:disabled,
+.combo-box-base:disabled {
+    -fx-opacity: 0.6;
+    -fx-background-color: -papel-oscuro;
+}
+
+.check-box .box {
+    -fx-border-color: -azul;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: -azul;
+}
+
+.titulo-formulario {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -azul;
+}
+
+.panel-tipo {
+    -fx-background-color: white;
+    -fx-border-color: -borde;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 12;
+}
+
+.panel-tipo:disabled {
+    -fx-opacity: 0.45;
+}
+
+.subtitulo-panel {
+    -fx-font-weight: bold;
+    -fx-text-fill: -azul;
+}
+
+/* ---------- Cuadros de diálogo ---------- */
+.dialog-pane {
+    -fx-background-color: -papel;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: -texto;
+}
