@@ -10,8 +10,8 @@ Proyecto desarrollado para la **Evaluación Final Transversal (EFT)** de la asig
 
 | Integrante | Usuario de GitHub |
 | --- | --- |
-| _Joaquín Antonio San Juan Gonzalez_ | _@joaquinsanjuan608 |
-| _Kabir Aramis Munoz Meneses_ | _@Ribakw_ |
+| Joaquín Antonio San Juan Gonzalez | @joaquinsanjuan608 |
+| Kabir Aramis Munoz Meneses | @Ribakw |
 
 - **Docente:** ar.vargas@profesor.duoc.cl
 - **Variantes asignadas:** R4 (descuento por cantidad de solicitudes) e I1 (tema visual acorde al contexto)
